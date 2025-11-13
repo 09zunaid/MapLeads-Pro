@@ -1,0 +1,7 @@
+{
+  "name": "MapLeads Pro",
+  "description": "An application for freelancers, marketers, and sales professionals to extract local business data from Google Maps for lead generation, market research, and outreach campaigns.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
